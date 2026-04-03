@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CRUDS</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1>CRUD SYSTEM</h1>
+            <!-- Inputs -->
+            <div class="inputs">
+                <input type="text" id="title" placeholder="Product Title">
+                <input type="number" id="price" placeholder="Price">
+                <input type="number" id="taxes" placeholder="Taxes">
+                <input type="number" id="ads" placeholder="Ads">
+                <input type="number" id="discount" placeholder="Discount">
+                <input type="number" id="count" placeholder="Count">
+                <input type="text" id="category" placeholder="Category">
+                <span id="calcTotal">Total : </span>
+                <button id="submit">Create</button>
+            </div>
+            <!-- Search -->
+            <div class="search">
+                <input type="text" id="search" placeholder="Search">
+                <div class="btns">
+                    <button id="searchTitle">Search By Title</button>
+                    <button id="searchCategory">Search By Category</button>
+                </div>
+            </div>
+            <!-- Table -->
+            <div class="outer">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Title</th>
+                            <th>Price</th>
+                            <th>Taxes</th>
+                            <th>Ads</th>
+                            <th>Discount</th>
+                            <th>Total</th>
+                            <th>Category</th>
+                            <th>Update</th>
+                            <th>Delete</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody">
+                    </tbody>
+                </table>
+            </div>
+            <button id="deleteAll">Delete All</button>
+        </div>
+        <script src="main.js"></script>
+    </body>
+</html> 
